@@ -1,8 +1,8 @@
-# 🔐 Supply Chain Cyber Threat Classifier
+#  Supply Chain Cyber Threat Classifier
 
 An ML-based cyber threat detection and classification system for agri-food supply chain network traffic — built as a core research prototype for **Semantic-Aware Cyber Digital Twin** architecture development.
 
-## 📌 Project Overview
+## Project Overview
 
 This project trains and evaluates three machine learning classifiers to detect and categorise cyber threats in agri-food supply chain IoT/OT network traffic:
 
@@ -14,7 +14,7 @@ This project trains and evaluates three machine learning classifiers to detect a
 | **MITM** | Man-in-the-Middle sensor data interception |
 | **RANSOMWARE** | Ransomware C2 callback communication patterns |
 
-## 🔬 Research Motivation
+## Research Motivation
 
 This classifier forms the **anomaly detection layer** of a Semantic-Aware Cyber Digital Twin (SA-CDT) framework for agri-food supply chains — the focus of PhD research at Maynooth University's Department of Computer Science (Dr. Mansoor Ahmed, ADAPT Centre).
 
@@ -25,7 +25,7 @@ In a full SA-CDT architecture:
 
 This project implements step 1 — providing the ML detection backbone.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -34,7 +34,7 @@ This project implements step 1 — providing the ML detection backbone.
 | ML Framework | scikit-learn |
 | Dataset | Synthetic — modelled on KDD Cup 99 features, adapted for agri-food IoT/OT |
 
-## 📊 Results
+## Results
 
 | Model | Accuracy |
 |---|---|
@@ -44,7 +44,7 @@ This project implements step 1 — providing the ML detection backbone.
 
 Live demo correctly classifies: NORMAL traffic, DoS floods, Ransomware C2, MITM attacks, and Probe scans — all with high confidence.
 
-## 🚀 How to Run
+## How to Run
 
 ```bash
 # 1. Clone the repository
@@ -58,7 +58,7 @@ pip install -r requirements.txt
 python classifier.py
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 supply-chain-threat-classifier/
@@ -68,17 +68,17 @@ supply-chain-threat-classifier/
 └── README.md
 ```
 
-## 🔮 Future Extensions
+## Future Extensions
 
 - Replace synthetic data with real network captures from agri-food SCADA systems
 - Add LSTM-based temporal anomaly detection for sequential traffic patterns
 - Integrate with OWL semantic reasoning layer for context-aware threat interpretation
 - Connect to IoT Anomaly Monitor (Project 1) for end-to-end CDT pipeline
 
-## 👤 Author
+## Author
 
 **Asad Raza**  
 BSc Computer Science — BIIT, PMAS Arid Agriculture University Rawalpindi  
-📧 asadraza0667@gmail.com  
+ asadraza0667@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/asad-raza-a007r)  
 🔗 [Related Project: Agri-food IoT Anomaly Monitor](https://github.com/AsadRaza067/agri-iot-anomaly-monitor)
