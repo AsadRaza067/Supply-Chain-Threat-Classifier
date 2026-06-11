@@ -68,10 +68,10 @@ This project trains and evaluates multiple machine learning classifiers to detec
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/AsadRaza067/Multi-Class-Cyber-Threat-Detection-Agri-Food-IoT.git
+git clone https://github.com/AsadRaza067/Multi-Class-Cyber-Threat-Detection-in-Agri-Food-IoT-Networks-Using-Ensemble-Machine-Learning
 
 # 2. Enter the project directory
-cd Multi-Class-Cyber-Threat-Detection-Agri-Food-IoT
+cd Multi-Class-Cyber-Threat-Detection-in-Agri-Food-IoT-Networks-Using-Ensemble-Machine-Learning
 
 # 3. Install dependencies
 pip install -r requirements.txt
@@ -85,7 +85,7 @@ python classifier.py
 ## Project Structure
 
 ```text
-Multi-Class-Cyber-Threat-Detection-Agri-Food-IoT/
+Multi-Class-Cyber-Threat-Detection-in-Agri-Food-IoT-Networks-Using-Ensemble-Machine-Learning/
 │
 ├── classifier.py       # Dataset generation, ML training, evaluation and live inference
 ├── requirements.txt    # Python dependencies
